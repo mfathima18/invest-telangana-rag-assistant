@@ -190,3 +190,6 @@ GitHub: https://github.com/mfathima18
 ---
 
 *This project was developed as a practical implementation of Retrieval-Augmented Generation, hybrid information retrieval and LLM-based document question answering.*
+## Application Screenshot
+
+![Invest Telangana RAG Assistant](screenshots/streamlit_app.png)
